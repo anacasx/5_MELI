@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.meli.orders.controller.OrderControllerIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.37 s -- in com.meli.orders.controller.OrderControllerIntegrationTest

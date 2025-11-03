@@ -10,3 +10,7 @@ spring:
     show-sql: true
 server:
   port: 8081
+
+springdoc:
+  swagger-ui:
+    enabled: false

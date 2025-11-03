@@ -1,1 +1,2 @@
-com/meli/MeliApplicationTests.class
+com/meli/orders/controller/OrderControllerIntegrationTest.class
+com/meli/orders/service/OrderServiceTest.class
